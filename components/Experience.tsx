@@ -94,7 +94,7 @@ export default function Experience() {
               text-transparent
               "
               >
-                DevOps Engineer Intern
+                DevOps Engineer 
               </h3>
 
 
