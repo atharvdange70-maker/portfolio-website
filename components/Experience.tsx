@@ -126,7 +126,7 @@ export default function Experience() {
               shadow-lg shadow-cyan-500/20
               "
               >
-                🚀 9 Month
+                🚀 Janvary 2026 To Present
               </span>
 
             </div>
