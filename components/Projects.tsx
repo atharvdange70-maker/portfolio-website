@@ -24,155 +24,206 @@ const projects: Project[] = [
     category: "CLOUD NATIVE • DEVOPS",
     role: "DevOps Engineering",
     short:
-      "Microservices-based Healthcare ERP platform using React, Spring Boot, MongoDB Atlas, and AWS EKS.",
+      "Microservices-based Healthcare ERP platform built with React, Spring Boot, MongoDB Atlas, and AWS EKS.",
     description:
-      "Developed and supported a microservices-based Healthcare ERP platform consisting of Product, Order, and User Services. Managed AWS infrastructure with a focus on cost optimization, scalability, high availability, and security. Hosted the frontend using S3, CloudFront, Route 53, and ACM. Automated CI/CD pipelines using Jenkins, Maven, Git, and Docker for builds, testing, image creation, ECR publishing, and EKS deployments. Provisioned infrastructure using Terraform and managed Kubernetes workloads using Deployments, Services, ConfigMaps, Secrets, Ingress, and Helm. Monitored performance using CloudWatch and Datadog and supported troubleshooting in an Agile team.",
+      "Designed and supported a microservices-based Healthcare ERP platform with Product, Order, and User services. Worked on AWS infrastructure, CI/CD automation, containerization, Kubernetes deployments, monitoring, and cloud operations, with a focus on scalability, security, reliability, and cost optimization.",
     architecture: [
-      "React Frontend",
-      "Spring Boot Microservices",
-      "MongoDB Atlas",
-      "AWS EKS",
-      "Jenkins CI/CD",
-      "Terraform Infrastructure",
+      "React frontend hosted on Amazon S3 and delivered through CloudFront.",
+      "Route 53 and ACM configured for domain routing and HTTPS.",
+      "Spring Boot microservices containerized using Docker.",
+      "Docker images stored in Amazon ECR and deployed to AWS EKS.",
+      "Terraform used to provision AWS infrastructure.",
+      "CloudWatch and Datadog used for monitoring and troubleshooting.",
     ],
     tools: {
-      cloud: [
-        "AWS EKS", "ECR", "S3", "CloudFront",
-        "Route 53", "ACM", "VPC", "IAM", "CloudWatch",
+      "Cloud & Infrastructure": [
+        "AWS EKS",
+        "ECR",
+        "S3",
+        "CloudFront",
+        "Route 53",
+        "ACM",
+        "VPC",
+        "IAM",
+        "CloudWatch",
       ],
-      devops: [
-        "Terraform", "Jenkins", "Git", "GitHub",
-        "Docker", "Kubernetes", "Helm",
+      "DevOps & Automation": [
+        "Terraform",
+        "Jenkins",
+        "Docker",
+        "Kubernetes",
+        "Helm",
+        "Maven",
       ],
-      development: [
-        "Spring Boot", "React", "MongoDB Atlas", "Maven",
+      "Development & Monitoring": [
+        "Spring Boot",
+        "React",
+        "MongoDB Atlas",
+        "Datadog",
+        "Linux",
+        "Bash",
+        "Git",
+        "GitHub",
       ],
-      monitoring: ["Datadog", "Linux", "Bash"],
     },
     highlights: [
-      "AWS infrastructure management and cost optimization",
-      "CI/CD automation using Jenkins, Maven, and Docker",
-      "Infrastructure provisioning using Terraform",
-      "Kubernetes workload management using EKS",
-      "Frontend delivery using S3 and CloudFront",
-      "Monitoring using CloudWatch and Datadog",
-      "Product, Order, and User microservices",
-      "Agile team collaboration and troubleshooting",
+      "Implemented Jenkins CI/CD pipelines for Maven builds, testing, Docker image creation, and Kubernetes deployments.",
+      "Provisioned AWS networking and EKS infrastructure using reusable Terraform configurations.",
+      "Managed Kubernetes Deployments, Services, ConfigMaps, Secrets, Ingress, and Helm releases.",
+      "Configured S3, CloudFront, Route 53, and ACM for frontend hosting and secure delivery.",
+      "Used CloudWatch and Datadog for monitoring, troubleshooting, and operational visibility.",
+      "Focused on AWS cost optimization, scalability, high availability, and infrastructure reliability.",
     ],
     github: "",
     linkedin:
       "https://www.linkedin.com/in/atharv-dange-03960a3b8/details/projects/edit/forms/1285401923/",
   },
-
   {
     number: "02",
     title: "EBS Backup Automation",
-    category: "SERVERLESS • AWS AUTOMATION",
-    role: "Cloud Engineering",
+    category: "AWS • AUTOMATION",
+    role: "Cloud & DevOps Engineering",
     short:
-      "Automated EBS snapshot creation using AWS serverless services.",
+      "Automated AWS EBS volume backup operations to improve backup management and infrastructure reliability.",
     description:
-      "Built a serverless AWS backup automation solution using Lambda, API Gateway, S3, CloudFront, IAM, and EBS Snapshots. Implemented automated snapshot creation, scheduled backups, and simplified snapshot management for backup and disaster recovery.",
+      "Built an AWS EBS Backup Automation project to simplify volume backup operations using AWS services and automation. The project focuses on managing EBS snapshots, reducing manual effort, and improving backup consistency.",
     architecture: [
-      "Amazon EBS",
-      "AWS Lambda",
-      "API Gateway",
-      "Amazon S3",
-      "CloudFront",
-      "IAM",
+      "AWS EC2 instances use attached EBS volumes.",
+      "EBS snapshots provide point-in-time volume backups.",
+      "Automation manages backup operations.",
+      "AWS resources are managed through IAM permissions.",
+      "Backup operations can be monitored through AWS services.",
     ],
     tools: {
-      cloud: [
-        "AWS Lambda", "API Gateway", "EBS",
-        "S3", "CloudFront", "IAM",
-      ],
-      automation: [
-        "Serverless Architecture",
-        "Scheduled Backups",
-      ],
+      "Cloud": ["AWS EC2", "Amazon EBS", "EBS Snapshots", "IAM"],
+      "Automation": ["AWS CLI", "Shell Scripting", "Linux"],
+      "Version Control": ["Git", "GitHub"],
     },
     highlights: [
-      "Automated EBS snapshot creation",
-      "Scheduled backup workflows",
-      "Serverless AWS architecture",
-      "Simplified snapshot management",
-      "Backup and disaster recovery",
+      "Automated EBS volume backup and snapshot operations.",
+      "Reduced repetitive manual backup tasks through automation.",
+      "Worked with AWS CLI to manage cloud resources.",
+      "Applied IAM permissions for controlled AWS resource access.",
+      "Organized automation scripts and project files using Git and GitHub.",
     ],
     github:
       "https://github.com/atharvdange70-maker/EduBlitz-EBS-Backup-Automation",
   },
-
   {
     number: "03",
     title: "3-Tier Architecture Deployment",
     category: "AWS • CLOUD INFRASTRUCTURE",
-    role: "Cloud Infrastructure Engineering",
+    role: "Cloud & DevOps Engineering",
     short:
-      "Designed and deployed a scalable AWS 3-tier architecture.",
+      "Deployed a scalable three-tier web application using AWS networking, EC2, RDS, and cloud services.",
     description:
-      "Designed and deployed a three-tier AWS web application where users can submit enquiry forms. Hosted the frontend on Amazon S3 and CloudFront, deployed the Java backend on EC2, and integrated Amazon RDS MySQL. Configured VPC networking, public and private subnets, security groups, and infrastructure connectivity.",
+      "Implemented a three-tier AWS architecture separating the web, application, and database layers. Configured public and private subnets, security groups, EC2 instances, and Amazon RDS to improve application isolation, security, and maintainability.",
     architecture: [
-      "Frontend: S3 + CloudFront",
-      "Application: EC2",
-      "Database: RDS MySQL",
-      "Networking: VPC",
-      "Security Groups",
+      "Web tier deployed in public subnets.",
+      "Application tier deployed in private subnets.",
+      "Database tier hosted using Amazon RDS.",
+      "VPC and subnet configuration provide network isolation.",
+      "Security Groups control communication between tiers.",
+      "S3 and CloudFront support static content delivery.",
     ],
     tools: {
-      cloud: ["EC2", "VPC", "RDS", "S3", "CloudFront"],
-      networking: [
-        "Public Subnets",
-        "Private Subnets",
+      "AWS Services": [
+        "EC2",
+        "VPC",
+        "Subnets",
         "Security Groups",
+        "RDS",
+        "S3",
+        "CloudFront",
       ],
+      "Infrastructure": ["Linux", "AWS CLI"],
+      "Version Control": ["Git", "GitHub"],
     },
     highlights: [
-      "Three-tier cloud architecture",
-      "Frontend hosting using S3 and CloudFront",
-      "Java backend deployment on EC2",
-      "Amazon RDS MySQL integration",
-      "Secure VPC networking",
-      "Separate application and database layers",
+      "Designed a three-tier cloud architecture on AWS.",
+      "Configured public and private subnets for application isolation.",
+      "Deployed EC2 instances for application hosting.",
+      "Configured Amazon RDS for database management.",
+      "Implemented Security Groups to control network traffic.",
+      "Used AWS services to improve application security and scalability.",
     ],
     github:
       "https://github.com/atharvdange70-maker/edublitz-3tier-web-application",
   },
-
   {
     number: "04",
     title: "Highly Available Web Application",
     category: "AWS • HIGH AVAILABILITY",
-    role: "Cloud Infrastructure Engineering",
+    role: "Cloud & DevOps Engineering",
     short:
-      "Highly available AWS application using ALB and EC2 Auto Scaling.",
+      "Built a highly available AWS web application using Load Balancing and Auto Scaling.",
     description:
-      "Designed and deployed a highly available AWS web application using an Application Load Balancer and EC2 Auto Scaling across multiple Availability Zones. Configured launch templates, VPC networking, security groups, IAM, and CloudWatch to support automated scaling, traffic distribution, and reliable application availability.",
+      "Designed and deployed a highly available web application on AWS using EC2 instances, an Application Load Balancer, and Auto Scaling. The architecture supports traffic distribution and automatic scaling based on application demand.",
     architecture: [
-      "Application Load Balancer",
-      "EC2 Auto Scaling",
-      "Multiple Availability Zones",
-      "Launch Templates",
-      "Amazon VPC",
-      "CloudWatch",
+      "Application Load Balancer distributes incoming traffic.",
+      "EC2 instances run across multiple Availability Zones.",
+      "Auto Scaling Group manages instance capacity.",
+      "Target Groups route requests to healthy instances.",
+      "Security Groups control application access.",
+      "CloudWatch supports infrastructure monitoring.",
     ],
     tools: {
-      cloud: ["EC2", "VPC", "IAM", "CloudWatch"],
-      networking: [
+      "AWS Services": [
+        "EC2",
         "Application Load Balancer",
+        "Auto Scaling",
+        "VPC",
+        "CloudWatch",
         "Security Groups",
       ],
-      scaling: ["Auto Scaling", "Launch Templates"],
+      "Infrastructure": ["Linux", "AWS CLI"],
+      "Version Control": ["Git", "GitHub"],
     },
     highlights: [
-      "Application Load Balancer configuration",
-      "EC2 Auto Scaling implementation",
-      "Multi-AZ infrastructure",
-      "Launch template configuration",
-      "CloudWatch monitoring",
-      "High availability and scalability",
+      "Configured an Application Load Balancer to distribute traffic.",
+      "Implemented Auto Scaling to manage changing application demand.",
+      "Deployed EC2 instances across multiple Availability Zones.",
+      "Configured target groups and health checks.",
+      "Used CloudWatch to monitor AWS resources.",
+      "Focused on availability, scalability, and reliability.",
     ],
     github:
       "https://github.com/atharvdange70-maker/Highly-Available-Web-Application-using-Auto-Scaling",
+  },
+];
+
+const cardThemes = [
+  {
+    bg: "bg-blue-50",
+    accent: "bg-blue-600",
+    text: "text-blue-700",
+    border: "border-blue-200",
+    number: "text-blue-200",
+    glow: "group-hover:bg-blue-100",
+  },
+  {
+    bg: "bg-violet-50",
+    accent: "bg-violet-600",
+    text: "text-violet-700",
+    border: "border-violet-200",
+    number: "text-violet-200",
+    glow: "group-hover:bg-violet-100",
+  },
+  {
+    bg: "bg-cyan-50",
+    accent: "bg-cyan-600",
+    text: "text-cyan-700",
+    border: "border-cyan-200",
+    number: "text-cyan-200",
+    glow: "group-hover:bg-cyan-100",
+  },
+  {
+    bg: "bg-emerald-50",
+    accent: "bg-emerald-600",
+    text: "text-emerald-700",
+    border: "border-emerald-200",
+    number: "text-emerald-200",
+    glow: "group-hover:bg-emerald-100",
   },
 ];
 
@@ -184,167 +235,180 @@ export default function Projects() {
 
   const goToProject = (index: number) => {
     setSelectedIndex((index + projects.length) % projects.length);
-    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
     <section
       id="projects"
-      className="min-h-screen px-6 py-24 text-white"
+      className="relative overflow-hidden bg-[#f7f8fc] px-5 py-24 text-slate-900 sm:px-8 lg:px-12"
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-blue-100/50 blur-3xl" />
+      <div className="pointer-events-none absolute -right-40 bottom-10 h-96 w-96 rounded-full bg-violet-100/50 blur-3xl" />
 
-        {/* Header */}
-        <div className="mb-12">
-          <p className="text-blue-400 text-sm font-semibold tracking-widest mb-4">
-            ENGINEERING PORTFOLIO / 2026
+      <div className="relative mx-auto max-w-6xl">
+        {/* Section heading */}
+        <div className="mb-14 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold tracking-[0.2em] text-slate-600 shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-blue-600" />
+            MY WORK
+          </span>
+
+          <h2 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
+            Featured{" "}
+            <span className="text-blue-600">Projects.</span>
+          </h2>
+
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
+            Practical cloud and DevOps projects focused on AWS
+            infrastructure, automation, containerization, and scalable
+            deployments.
           </p>
-
-          <div className="flex flex-col md:flex-row justify-between gap-5">
-            <div>
-              <h2 className="text-4xl md:text-6xl font-bold mb-4">
-                Selected Projects
-                <span className="text-blue-500">.</span>
-              </h2>
-
-              <p className="text-gray-400">
-                Cloud Infrastructure • DevOps • Automation
-              </p>
-            </div>
-
-            <div className="border border-slate-700 rounded-xl px-6 py-4 w-fit">
-              <p className="text-3xl font-bold text-blue-400">04</p>
-              <p className="text-gray-400 text-xs">
-                Featured Projects
-              </p>
-            </div>
-          </div>
         </div>
 
-        {/* Project Cards */}
         {selected === null ? (
-          <div>
-            <div className="flex items-center justify-between mb-6">
-              <p className="text-gray-500 text-xs tracking-widest">
-                PROJECT DIRECTORY
-              </p>
-              <p className="text-gray-500 text-xs">
-                SELECT A PROJECT ↗
-              </p>
+          <>
+            {/* Project cards */}
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {projects.map((project, index) => {
+                const theme = cardThemes[index];
+
+                return (
+                  <article
+                    key={project.number}
+                    className={`group relative overflow-hidden rounded-3xl border ${theme.border} ${theme.bg} p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl sm:p-8`}
+                  >
+                    <div
+                      className={`pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/70 blur-2xl transition-all ${theme.glow}`}
+                    />
+
+                    <div className="relative">
+                      <div className="flex items-center justify-between gap-3">
+                        <span
+                          className={`text-5xl font-black tracking-tighter ${theme.number}`}
+                        >
+                          {project.number}
+                        </span>
+
+                        {index === 0 && (
+                          <span className="rounded-full bg-blue-600 px-3 py-1.5 text-[10px] font-bold tracking-widest text-white shadow-sm">
+                            FEATURED
+                          </span>
+                        )}
+                      </div>
+
+                      <p
+                        className={`mt-7 text-[11px] font-extrabold tracking-[0.18em] ${theme.text}`}
+                      >
+                        {project.category}
+                      </p>
+
+                      <h3 className="mt-3 text-2xl font-bold leading-tight text-slate-900 transition-colors group-hover:text-slate-700 sm:text-3xl">
+                        {project.title}
+                      </h3>
+
+                      <p className="mt-4 min-h-18 text-sm leading-7 text-slate-600">
+                        {project.short}
+                      </p>
+
+                      <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-300/70 pt-5">
+                        <span className="text-xs font-semibold text-slate-500">
+                          {project.role}
+                        </span>
+
+                        <button
+                          onClick={() => goToProject(index)}
+                          className={`inline-flex items-center gap-2 rounded-full ${theme.accent} px-5 py-3 text-xs font-bold text-white shadow-md transition-all hover:scale-105 hover:shadow-lg`}
+                        >
+                          Explore Details
+                          <span className="text-base">→</span>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
 
-            <div className="grid sm:grid-cols-2 gap-4">
-              {projects.map((project, index) => (
-                <button
-                  key={project.number}
-                  onClick={() => goToProject(index)}
-                  className="group text-left bg-slate-900/50 border border-slate-800 hover:border-blue-500/70 rounded-xl p-5 transition-all duration-300 hover:bg-slate-900 hover:-translate-y-1"
-                >
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-blue-400 text-sm font-mono">
-                      / {project.number}
-                    </span>
-
-                    {index === 0 ? (
-                      <span className="text-emerald-400 text-xs">
-                        ★ FEATURED
-                      </span>
-                    ) : (
-                      <span className="text-gray-500 text-xs">
-                        PROJECT
-                      </span>
-                    )}
-                  </div>
-
-                  <h3 className="text-lg md:text-xl font-semibold mb-2 group-hover:text-blue-400 transition-colors">
-                    {project.title}
-                  </h3>
-
-                  <p className="text-blue-400/80 text-xs tracking-wider mb-3">
-                    {project.category}
-                  </p>
-
-                  <p className="text-gray-400 text-sm leading-6 mb-5">
-                    {project.short}
-                  </p>
-
-                  <div className="flex items-center justify-between border-t border-slate-800 pt-4">
-                    <span className="text-gray-500 text-xs">
-                      {project.role}
-                    </span>
-
-                    <span className="text-blue-400 text-sm group-hover:translate-x-1 transition-transform">
-                      Explore Details →
-                    </span>
-                  </div>
-                </button>
-              ))}
-            </div>
-          </div>
+            <p className="mt-10 text-center text-sm text-slate-500">
+              Select a project to explore its architecture, tools, and
+              engineering contributions.
+            </p>
+          </>
         ) : (
+          /* Project details */
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl">
+            <div className="border-b border-slate-200 bg-slate-50 p-6 sm:p-9">
+              <button
+                onClick={() => setSelectedIndex(null)}
+                className="mb-8 inline-flex items-center gap-2 text-sm font-bold text-slate-500 transition hover:text-blue-600"
+              >
+                <span>←</span>
+                Back to all projects
+              </button>
 
-          /* Project Details */
-          <div>
-            <button
-              onClick={() => setSelectedIndex(null)}
-              className="text-gray-400 hover:text-blue-400 text-sm mb-8 transition-colors"
-            >
-              ← Back to all projects
-            </button>
-
-            <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 md:p-10">
-
-              <div className="flex flex-wrap justify-between gap-3 mb-8">
-                <span className="text-blue-400 text-sm font-mono">
-                  PROJECT / {selected.number}
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <span className="rounded-full bg-blue-100 px-4 py-2 text-xs font-bold tracking-wider text-blue-700">
+                  {selected.category}
                 </span>
 
-                <span className="text-xs text-gray-400 border border-slate-700 px-3 py-2 rounded-full">
-                  {selected.category}
+                <span className="text-5xl font-black tracking-tighter text-slate-200">
+                  {selected.number}
                 </span>
               </div>
 
-              <p className="text-sm text-gray-500 mb-3">
-                {selected.role}
-              </p>
-
-              <h3 className="text-3xl md:text-4xl font-bold mb-5">
+              <h3 className="mt-5 text-3xl font-extrabold text-slate-900 sm:text-4xl">
                 {selected.title}
               </h3>
 
-              <p className="text-gray-300 leading-8 mb-10">
-                {selected.description}
+              <p className="mt-3 text-sm font-semibold text-blue-700">
+                {selected.role}
               </p>
 
-              {/* Architecture */}
-              <h4 className="text-sm text-gray-400 uppercase tracking-widest mb-5">
-                Architecture Overview
-              </h4>
+              <p className="mt-5 max-w-3xl text-base leading-8 text-slate-600">
+                {selected.description}
+              </p>
+            </div>
 
-              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mb-10">
-                {selected.architecture.map((item, index) => (
-                  <div
-                    key={item}
-                    className="bg-slate-800/70 border border-slate-700/50 rounded-lg p-3"
-                  >
-                    <span className="text-blue-400 text-xs block mb-2">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <p className="text-sm text-gray-300">{item}</p>
-                  </div>
-                ))}
+            <div className="grid gap-10 p-6 sm:p-9 lg:grid-cols-2">
+              {/* Architecture */}
+              <div>
+                <h4 className="mb-5 flex items-center gap-3 text-xl font-bold text-slate-900">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-100 text-blue-700">
+                    01
+                  </span>
+                  Architecture Overview
+                </h4>
+
+                <div className="space-y-3">
+                  {selected.architecture.map((item, index) => (
+                    <div
+                      key={index}
+                      className="flex gap-3 rounded-xl border border-slate-100 bg-slate-50 p-4"
+                    >
+                      <span className="mt-0.5 font-bold text-blue-600">
+                        →
+                      </span>
+                      <p className="text-sm leading-6 text-slate-600">
+                        {item}
+                      </p>
+                    </div>
+                  ))}
+                </div>
               </div>
 
-              {/* Technologies */}
-              <h4 className="text-sm text-gray-400 uppercase tracking-widest mb-5">
-                Technology Stack
-              </h4>
+              {/* Technology stack */}
+              <div>
+                <h4 className="mb-5 flex items-center gap-3 text-xl font-bold text-slate-900">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
+                    02
+                  </span>
+                  Technology Stack
+                </h4>
 
-              <div className="space-y-5 mb-10">
-                {Object.entries(selected.tools).map(
-                  ([category, items]) => (
+                <div className="space-y-5">
+                  {Object.entries(selected.tools).map(([category, items]) => (
                     <div key={category}>
-                      <p className="text-blue-400 text-xs uppercase tracking-widest mb-3">
+                      <p className="mb-3 text-sm font-bold text-slate-700">
                         {category}
                       </p>
 
@@ -352,46 +416,52 @@ export default function Projects() {
                         {items.map((tool) => (
                           <span
                             key={tool}
-                            className="px-3 py-2 text-sm rounded-lg bg-blue-500/10 text-blue-300 border border-blue-500/20"
+                            className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-600 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700"
                           >
                             {tool}
                           </span>
                         ))}
                       </div>
                     </div>
-                  )
-                )}
+                  ))}
+                </div>
               </div>
+            </div>
 
-              {/* Contributions */}
-              <h4 className="text-sm text-gray-400 uppercase tracking-widest mb-5">
+            {/* Engineering contributions */}
+            <div className="border-t border-slate-200 bg-[#fbfcff] p-6 sm:p-9">
+              <h4 className="mb-6 flex items-center gap-3 text-xl font-bold text-slate-900">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+                  03
+                </span>
                 Key Engineering Contributions
               </h4>
 
-              <div className="grid md:grid-cols-2 gap-3 mb-10">
+              <div className="grid gap-3 sm:grid-cols-2">
                 {selected.highlights.map((item, index) => (
                   <div
-                    key={item}
-                    className="flex items-start gap-3 bg-slate-800/70 p-4 rounded-lg"
+                    key={index}
+                    className="flex gap-3 rounded-xl border border-slate-200 bg-white p-4"
                   >
-                    <span className="text-blue-400 font-bold">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <p className="text-sm text-gray-300">{item}</p>
+                    <span className="font-bold text-emerald-600">✓</span>
+                    <p className="text-sm leading-6 text-slate-600">
+                      {item}
+                    </p>
                   </div>
                 ))}
               </div>
 
-              {/* Links */}
-              <div className="pt-6 border-t border-slate-800 flex flex-wrap gap-4">
+              {/* Project links */}
+              <div className="mt-8 flex flex-wrap gap-3">
                 {selected.github && (
                   <a
                     href={selected.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-medium text-sm transition"
+                    className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-bold text-white transition hover:bg-slate-700"
                   >
-                    View on GitHub ↗
+                    GitHub Repository
+                    <span>↗</span>
                   </a>
                 )}
 
@@ -400,39 +470,37 @@ export default function Projects() {
                     href={selected.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-3 border border-slate-600 hover:border-blue-500 rounded-lg font-medium text-sm transition"
+                    className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-6 py-3 text-sm font-bold text-blue-700 transition hover:bg-blue-100"
                   >
-                    View on LinkedIn ↗
+                    LinkedIn
+                    <span>↗</span>
                   </a>
                 )}
               </div>
             </div>
 
-            {/* Navigation */}
-            <div className="flex justify-between items-center mt-6">
+            {/* Previous / Next */}
+            <div className="flex items-center justify-between border-t border-slate-200 bg-white p-5 sm:px-9">
               <button
                 onClick={() => goToProject(selectedIndex! - 1)}
-                className="text-gray-400 hover:text-blue-400 text-sm transition"
+                className="rounded-full border border-slate-200 px-5 py-3 text-sm font-bold text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
               >
-                ← Previous Project
+                ← Previous
               </button>
+
+              <span className="text-xs font-bold tracking-widest text-slate-400">
+                {selected.number} / 04
+              </span>
 
               <button
                 onClick={() => goToProject(selectedIndex! + 1)}
-                className="text-gray-400 hover:text-blue-400 text-sm transition"
+                className="rounded-full border border-slate-200 px-5 py-3 text-sm font-bold text-slate-600 transition hover:border-blue-300 hover:text-blue-700"
               >
-                Next Project →
+                Next →
               </button>
             </div>
           </div>
         )}
-
-        {/* Footer */}
-        <p className="text-center text-gray-500 text-sm mt-12">
-          Building scalable infrastructure. Automating deployments.
-          Engineering reliable cloud solutions.
-        </p>
-
       </div>
     </section>
   );
